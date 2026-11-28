@@ -83,7 +83,7 @@ flutter_launcher_icons:
   # The foreground is drawn full-bleed with the subject already inside the
   # adaptive-icon safe zone, so it needs no extra inset.
   adaptive_icon_foreground_inset: 0
-  adaptive_icon_background: "#1C1915"
+  adaptive_icon_background: "#1EA058"
   adaptive_icon_foreground: "assets/icon_foreground.png"
   adaptive_icon_monochrome: "assets/icon_monochrome.png"
 
@@ -93,7 +93,7 @@ flutter_native_splash:
   image: "assets/splash.png"
   android_12:
     image: "assets/icon_foreground.png"
-    icon_background_color: "#1C1915"
-    icon_background_color_dark: "#1C1915"
+    icon_background_color: "#1EA058"
+    icon_background_color_dark: "#1EA058"
     color: "#F4EFE4"
     color_dark: "#14120F"
